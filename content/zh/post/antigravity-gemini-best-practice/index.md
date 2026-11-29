@@ -2,7 +2,7 @@
 date: '2026-11-29T13:54:00+08:00'
 lastmod: '2026-11-29T13:54:00+08:00'
 draft: false
-title: 很多人说 Antigravity 不好用，是因为你还没用对 Gemini：官方开发者的最佳实践拆解
+title: Antigravity 最佳实践拆解
 slug: antigravity-gemini-best-practice
 description: 最近社区里很多人说 Antigravity 不好用，但 Gemini 自身能力很强。问题在于配置和提示词组织。本文拆解 Google 官方开发者给出的最佳实践，并附带完整提示词。
 tags:
